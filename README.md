@@ -1,12 +1,12 @@
 <p align="center">
-  <img src="assets/demo.gif" width="260" alt="A vertical clip made by Clipper: hook text on top, word-by-word captions below">
+  <img src="assets/demo.gif" width="260" alt="A vertical clip made by AgentClip: hook text on top, word-by-word captions below">
 </p>
 
 <p align="center"><a href="assets/demo.mp4">Watch the 30-second demo</a></p>
 
-<h1 align="center">Clipper</h1>
+<h1 align="center">AgentClip</h1>
 
-<p align="center"><b>Paste a long video into Claude Code. Get Shorts back.</b><br>
+<p align="center"><b>Paste a long video into Claude Code. Get vertical short form videos back.</b><br>
 Claude watches the whole thing, picks the moments worth posting, writes the hooks,<br>
 and your own computer cuts them into vertical clips with captions.</p>
 
@@ -16,7 +16,7 @@ You recorded a two-hour podcast. Somewhere in there are five moments that would 
 as Shorts. Finding them means scrubbing through the whole thing, cutting, reframing,
 captioning, and then staring at a blank title box.
 
-Clipper does that part. You type one line:
+AgentClip does that part. You type one line:
 
 ```
 /clipper:clip https://youtube.com/watch?v=... 5
@@ -29,7 +29,7 @@ and a few minutes later you have five vertical clips, each with:
 - **Word-by-word captions** that light up as each word is spoken.
 - **A crop that follows whoever is talking**, so two-person podcasts don't end up showing an empty chair.
 - **Dead air removed.** Pauses longer than 0.7 seconds are cut out.
-- **A posting file** next to each clip with a title, description and hashtags, ready to paste into YouTube, Instagram or TikTok.
+- **A posting file** next to each clip with a title, description and hashtags, ready to upload to any platform.
 
 It runs on your machine. No uploads to a clipping service, no watermark, no per-minute credits.
 
@@ -93,13 +93,6 @@ told us: the parts YouTube shows as **most replayed**, timestamps that **viewers
 comments**, and **energy spikes** in the audio. Those are leads. The choice comes down to whether
 a clip hooks in the first second, stands on its own, and ends on something.
 
-## What we learned posting with it
-
-We used Clipper on a real channel before releasing it. Two things stood out:
-
-- **Shorter won.** The clips that got pushed into the Shorts feed were 21 and 34 seconds long. Nothing over 38 seconds got any reach, so Clipper aims for 15 to 35.
-- **Reposting other people's clips is getting harder.** Since 1 October 2026, YouTube gives less reach to channels that mostly re-upload other creators' videos. Clips from your own content, or from creators who pay or invite clippers, are the way to go.
-
 ## Requirements
 
 | | |
@@ -113,7 +106,7 @@ Run `uv run --project <plugin folder> clipper doctor`, or just ask Claude to che
 
 ## Optional: Jev
 
-If you have a [TypeSafe](https://typesafe.ai) API key, set `TYPESAFE_API_KEY` and Clipper can pick and
+If you have a [TypeSafe](https://typesafe.ai) API key, set `TYPESAFE_API_KEY` and AgentClip can pick and
 render clips without Claude, scoring every candidate with Jev. It's fast and cheap (a few cents
 for an hour of video). Without a key, Claude does the picking.
 
@@ -126,6 +119,6 @@ programs, where creators pay clippers per view, are the legitimate way to clip o
 ## More
 
 - [User guide](docs/guide.md): every option, posting tips, troubleshooting
-- Issues and ideas: [GitHub issues](https://github.com/gouthamk16/clipper/issues)
+- Issues and ideas: [GitHub issues](https://github.com/gouthamk16/agentclip/issues)
 
 MIT licensed.
